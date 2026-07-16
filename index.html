@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="./styles/style.css" rel="stylesheet">    
+        <title>MyPassion | Music - EliasQuär</title>
+
+        <!-- Added basic form styling for readability -->
+        <style>
+            #contact label { display: block;d margin-bottom: 5px; font-weight: bold; }
+            #contact input[type="text"], #contact input[type="email"], #contact textarea {
+                width: 90%; max-width: 400px; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;
+            }
+            #contact button {
+                background-color: #333; color: white; padding: 10px 20px; border: none; cursor: pointer; border-radius: 4px; transition: background-color 0.3s;
+            }
+            #contact button:hover {
+                background-color: #555;
+            }
+        </style>
+    </head>
+    <body >
+        <div id="page-top"></div>
+        <header class="header">
+            <div class="lang">
+                <a href="index_de.html">de</a>
+            </div>
+            <h1>My Passion: <span class="title">Music</span></h1>
+            <a href="#about" class="nav">About</a><span> | </span>
+            <a href="#music" class="nav">Music</a><span> | </span>
+            <a href="#contact" class="nav">Contact</a>
+        </header>
+        <figure>
+            <img src="images/Profile02.png" alt="An uncolored profile image with a boy wearing a hoddy and headphones around his neck">
+        </figure>
+        <section id="about" class="text">
+            <h2>About me</h2>
+            <p>Hi, I'm Elias.</p>
+            <p>As you might notice when reading the title of this site, I am very interested in music ;).<br/>
+            I play the piano and cello and I often let my creativity flow into my own music-tracks.</p>
+            <p>One of my favorit styles in music is filmmusic.<br/>
+            I just love the soaring sound of a big orchestra in conjunction with other sometimes very experimental
+            instruments and sounds.</p>
+            <p>I am currently working on my own music-project called "My Passion".</p>
+            <p>If you are curios in what I produced so far, checkout the tracks below.</p>
+            <p>Yours,<br/>
+            <div class="sig">Elias</div><!--TODO fix some structiuring problems-->
+        </section>
+        <section class="music" id="music">
+            <h2 class="text">Music</h2>
+            <figure class="audio">
+                <figcaption>Dreams</figcaption>
+                <audio src="./media/Dreams_Skizze.mp3" controls controlslist="nodownload"></audio>                 
+            </figure>            
+            <figure class="audio">
+                <figcaption>The future begins Now</figcaption>
+                <audio src="./media/The_future_begins_Now.mp3" controls controlslist="nodownload"></audio>            
+            </figure>
+            <figure class="audio">
+                <figcaption>Memories</figcaption>
+                <audio src="./media/Memories.mp3" controls controlslist="nodownload"></audio>                        
+            </figure>
+            <figure class="audio">
+                <figcaption>Nature</figcaption>
+                <audio src="./media/Nature.mp3" controls controlslist="nodownload"></audio>                   
+            </figure>
+            <figure class="audio">
+                <figcaption>Avatar 2 Trailer-Soundtrack</figcaption>
+                <audio src="./media/Avatar_2_Trailer-Soundtrack.mp3" controls controlslist="nodownload"></audio>                    
+            </figure>
+        </section>
+        <section id="contact" class="text">
+            <h2>Contact</h2>
+            <form action="message.php" method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+        <section>
+            <p class="nav"><a class="totop" href="#page-top">Back to top</a></p>
+        </section>    
+    </body>
+</html>
+

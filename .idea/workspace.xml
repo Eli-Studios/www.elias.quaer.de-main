@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="74d6a3e9-d29b-41c1-99cf-b9c5fb997488" name="Changes" comment="v1.8&#10;&#10;- #TODO qodo-quality-check&#10;- a fexw warnings were fixed" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="15" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="PHP File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Eli-Studios&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Eli-Studios/www.elias.quaer.de.git&quot;,
+    &quot;accountId&quot;: &quot;038f40d6-bcba-451a-8d77-002103523242&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0068072479559913" />
+      <entry key="MS500" value="1.506138678829592" />
+      <entry key="S2" value="5.03849430884602" />
+      <entry key="S5" value="10.626427017470984" />
+      <entry key="S10" value="15.804171072825229" />
+      <entry key="S30" value="24.97014931544664" />
+      <entry key="S60" value="34.56362217799699" />
+      <entry key="M2" value="48.039630290416056" />
+      <entry key="M5" value="71.13435701014485" />
+      <entry key="M10" value="107.39792528818583" />
+      <entry key="M15" value="142.7393513357999" />
+      <entry key="M30" value="214.84457259025694" />
+      <entry key="H1" value="277.37894841803507" />
+      <entry key="H2" value="319.72102575752945" />
+      <entry key="H4" value="355.2050766913589" />
+      <entry key="D1" value="511.20263402455663" />
+      <entry key="W1" value="594.4123047472976" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="8.182040652577109E-137" />
+      <entry key="S5" value="6.762203081757855E-55" />
+      <entry key="S10" value="1.410886401757701E-27" />
+      <entry key="S30" value="2.3575138673172102E-9" />
+      <entry key="S60" value="8.899279399664647E-5" />
+      <entry key="M2" value="0.018164557998376987" />
+      <entry key="M5" value="0.45674575764891395" />
+      <entry key="M10" value="1.3485680483000828" />
+      <entry key="M15" value="1.936594477581834" />
+      <entry key="M30" value="2.7824808544032953" />
+      <entry key="H1" value="3.335983619620591" />
+      <entry key="H2" value="3.675059688157183" />
+      <entry key="H4" value="4.266642958065607" />
+      <entry key="D1" value="9.415494098742622" />
+      <entry key="W1" value="12.372165880028847" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.972027875826748" />
+      <entry key="MS500" value="1.484430138440127" />
+      <entry key="S2" value="5.012833890920087" />
+      <entry key="S5" value="10.600475341514702" />
+      <entry key="S10" value="15.778882432599866" />
+      <entry key="S30" value="24.953895988189785" />
+      <entry key="S60" value="34.55186983780754" />
+      <entry key="M2" value="48.04836929987936" />
+      <entry key="M5" value="71.57974425489101" />
+      <entry key="M10" value="108.72918397957427" />
+      <entry key="M15" value="144.65617641554527" />
+      <entry key="M30" value="217.60861122663042" />
+      <entry key="H1" value="280.701967456921" />
+      <entry key="H2" value="323.38829037770927" />
+      <entry key="H4" value="359.4669422425283" />
+      <entry key="D1" value="520.6163236180322" />
+      <entry key="W1" value="606.7841336124053" />
+    </decayedShown>
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/bin/php" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FWu1EGVYCTPu1Suo3y9TLi8UDO" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "DefaultHtmlFileTemplate": "HTML File",
+    "JavaScript Debug.index.html.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "PHP Script.contact.php.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/home/elias-qu-r/Schreibtisch/Workspace/Webentwicklung/Projekte/Caesar-Shiffre",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-php-predefined-a98d8de5180a-6bbb74dbab74-com.jetbrains.php.sharedIndexes-PS-261.25134.104" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="74d6a3e9-d29b-41c1-99cf-b9c5fb997488" name="Changes" comment="" />
+      <created>1782202928957</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782202928957</updated>
+      <workItem from="1782202930310" duration="323000" />
+      <workItem from="1782203314033" duration="5362000" />
+      <workItem from="1782216112023" duration="3052000" />
+      <workItem from="1782278215681" duration="1173000" />
+      <workItem from="1782280288214" duration="964000" />
+      <workItem from="1782461657994" duration="2170000" />
+      <workItem from="1782710624015" duration="671000" />
+      <workItem from="1782712786524" duration="920000" />
+      <workItem from="1782715301802" duration="17665000" />
+    </task>
+    <task id="LOCAL-00001" summary="v1.6&#10;&#10;- #TODO qodo-quality-check">
+      <option name="closed" value="true" />
+      <created>1782742495136</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1782742495136</updated>
+    </task>
+    <task id="LOCAL-00002" summary="v1.7&#10;&#10;- #TODO qodo-quality-check&#10;- en and de support was added">
+      <option name="closed" value="true" />
+      <created>1782797874240</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1782797874240</updated>
+    </task>
+    <task id="LOCAL-00003" summary="v1.7&#10;&#10;- #TODO qodo-quality-check&#10;- a fexw warnings were fixed">
+      <option name="closed" value="true" />
+      <created>1782797968128</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1782797968128</updated>
+    </task>
+    <task id="LOCAL-00004" summary="v1.8&#10;&#10;- #TODO qodo-quality-check&#10;- de/en switch was added to add multilangunage support">
+      <option name="closed" value="true" />
+      <created>1782798535720</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1782798535720</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="v1.2 &#10;&#10;-the position of the profile image is now centered -This keeps the webpage tight and esthetic" />
+    <MESSAGE value="v1.2-the position of the profile image is now centered -This keeps the webpage tight and esthetic" />
+    <MESSAGE value="v1.2 &#10;&#10;-the position of the profile image is now centered -This keeps the webpage tight and esthetic" />
+    <MESSAGE value="v1.1&#10;&#10;- 'About me'-section was added. ...there are some TOTOs that have to be done" />
+    <MESSAGE value="v1.1&#10; - 'About me'-section was added. ...there are some TOTOs that have to be done" />
+    <MESSAGE value="v1.1&#10;- 'About me'-section was added. ...there are some TOTOs that have to be done" />
+    <MESSAGE value="v1.1&#10;&#10;- 'About me'-section was added. ...there are some TOTOs that have to be done" />
+    <MESSAGE value="v1.0&#10;&#10;- 'Profil_image.svg' was added and resized" />
+    <MESSAGE value="v1.0&#10;&#10;- 'Profil_image.svg' was added and resized" />
+    <MESSAGE value="v1.6&#10;&#10;- #TODO qodo-quality-check" />
+    <MESSAGE value="v1.7&#10;&#10;- #TODO qodo-quality-check&#10;- en and de support was added" />
+    <MESSAGE value="v1.9&#10;&#10;- #TODO qodo-quality-check&#10;- Spelling and grammar were improved&#10;- the &quot;alt&quot;-attribute of the profile image was impoved" />
+    <MESSAGE value="v1.8&#10;&#10;- #TODO qodo-quality-check&#10;- a fexw warnings were fixed" />
+    <MESSAGE value="v1.8&#10;&#10;- #TODO qodo-quality-check&#10;- de/en switch was added to add multilangunage support" />
+    <MESSAGE value="v1.8&#10;&#10;- #TODO qodo-quality-check&#10;- a fexw warnings were fixed" />
+    <option name="LAST_COMMIT_MESSAGE" value="v1.8&#10;&#10;- #TODO qodo-quality-check&#10;- a fexw warnings were fixed" />
+  </component>
+</project>
