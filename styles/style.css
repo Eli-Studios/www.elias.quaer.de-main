@@ -58,20 +58,20 @@
     font-display: swap;
 }
 
-button {
-  color: darkgreen;
-  margin-top: 5%;
-  align-self: left;
+#contact {
+  transition: 0.5s ease-in-out;
+  will-change: transform;
 }
 
 #contact label { 
-  display: block; 
+  display: flex; 
   margin-bottom: 5px; 
   font-weight: normal;
   color: burlywood; 
 }
 
 #contact input[type="text"], #contact input[type="email"], #contact textarea {
+  display: flex;
   width: 90%; 
   max-width: 400px; 
   padding: 10px; 
@@ -82,22 +82,24 @@ button {
 }
 
 #contact button {
-  font-family: 'Grape Nuts';
-  font-size: 75%;
+  display: flex;
+  align-items: start;
+  font-size: 65%;
   padding: 10px 20px;
-  background-color: darkgreen; 
-  color: white; 
-  border: none; 
+  background-color: white;
+  color: darkgreen;
   cursor: pointer; 
-  border-radius: 4px; 
+  border: 1px solid #ccc; 
+  border-radius: 7px; 
   transition: 0.15s ease-in-out;
-  position: absolute;
-  bottom: -525%;
-  left: 13.5%;
 }
 
 #contact button:hover {
   opacity: 0.75;
+}
+
+#contact:hover {
+  transform: translate(10%) scaleX(120%);
 }
 
 figcaption {
@@ -168,8 +170,8 @@ a {
   padding: 10px 20px;
   background-color: whitesmoke; 
   color: darkgreen; 
-  border-radius: 7px; 
-  border-color: darkgreen; 
+  border-radius: 7px;
+  border-color: black; 
   cursor: pointer;
   text-decoration-line: none;
   transition: 0.15s ease-in-out;
