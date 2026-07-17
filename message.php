@@ -1,17 +1,3 @@
-<!DOCTYPE html>
-<html lang="de">
-<head>
-    <meta charset="UTF-8">
-    <title>Kontaktformular</title>
-    <style>
-        body { font-family: Arial, sans-serif; padding: 20px; }
-        form label { display: block; margin-top: 10px; font-weight: bold; }
-        form input[type="text"], form textarea { width: 100%; padding: 8px; margin-bottom: 15px; border: 1px solid #ccc; box-sizing: border-box; }
-        form button { background-color: #4CAF50; color: white; padding: 10px 20px; border: none; cursor: pointer; }
-    </style>
-</head>
-<body id="content">
-
 <?php
 // message.php: Script zur Verarbeitung des Kontaktformulars und Versand per E-Mail.
 if ($_SERVER["REQUEST_METHOD"] != "POST") {
@@ -50,7 +36,6 @@ $headers .= "Reply-To: $email" . "\r\n";
 if (mail($recipient, $subject, $message_body, "From: noreply@deine-website.de" . "\r\n" . "Reply-To: $email" . "\r\n")) {
     // Erfolg
     header("Location: index.html?status=success&message=Ihre Nachricht wurde erfolgreich gesendet und wird bald bearbeitet.");
-     UI\Area::scrollTo(UI\Point 50, UI\Size 50);
 
     } else {
     // Fehler beim Senden
@@ -58,8 +43,3 @@ if (mail($recipient, $subject, $message_body, "From: noreply@deine-website.de" .
 }
 
 exit;
-
-?>
-</body>
-</html>
-

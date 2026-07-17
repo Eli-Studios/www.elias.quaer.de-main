@@ -58,6 +58,12 @@
     font-display: swap;
 }
 
+button {
+  color: darkgreen;
+  margin-top: 5%;
+  align-self: left;
+}
+
 figcaption {
   color:  burlywood;
 }
@@ -68,6 +74,11 @@ figcaption {
   font-weight: 600;
   font-style: normal;
   padding: 0 5px;
+}
+
+label {
+  color:  burlywood;
+  font-size: 85%;
 }
 
 .lang {
