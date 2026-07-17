@@ -64,6 +64,42 @@ button {
   align-self: left;
 }
 
+#contact label { 
+  display: block; 
+  margin-bottom: 5px; 
+  font-weight: normal;
+  color: burlywood; 
+}
+
+#contact input[type="text"], #contact input[type="email"], #contact textarea {
+  width: 90%; 
+  max-width: 400px; 
+  padding: 10px; 
+  margin-bottom: 25px; 
+  border: 1px solid #ccc; 
+  border-radius: 4px; 
+  box-sizing: border-box;
+}
+
+#contact button {
+  font-family: 'Grape Nuts';
+  font-size: 75%;
+  padding: 10px 20px;
+  background-color: darkgreen; 
+  color: white; 
+  border: none; 
+  cursor: pointer; 
+  border-radius: 4px; 
+  transition: 0.15s ease-in-out;
+  position: absolute;
+  bottom: -525%;
+  left: 13.5%;
+}
+
+#contact button:hover {
+  opacity: 0.75;
+}
+
 figcaption {
   color:  burlywood;
 }
@@ -74,11 +110,6 @@ figcaption {
   font-weight: 600;
   font-style: normal;
   padding: 0 5px;
-}
-
-label {
-  color:  burlywood;
-  font-size: 85%;
 }
 
 .lang {
@@ -134,7 +165,12 @@ audio {
 }
 
 a {
-  color: darkgreen;
+  padding: 10px 20px;
+  background-color: whitesmoke; 
+  color: darkgreen; 
+  border-radius: 7px; 
+  border-color: darkgreen; 
+  cursor: pointer;
   text-decoration-line: none;
   transition: 0.15s ease-in-out;
   display: inline-block; /* Ensures transform works on links */
@@ -154,7 +190,13 @@ body {
   font-size: 200%;
   border: 5px solid #000000;
   box-sizing: border-box;
+  overscroll-behavior: smooth;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
 
 img {
   width: 25%;
@@ -177,7 +219,8 @@ padding: 0% 0%;
 }
 
 .totop {
-  margin-top: 2.25%;
+  position: relative;
+  top: 25px;
 }
 
 h2 {

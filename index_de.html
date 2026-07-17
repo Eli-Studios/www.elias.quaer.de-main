@@ -57,7 +57,18 @@
         </section>
         <section id="contact" class="text">
             <h2>Kontakt</h2>
-            <p>Wenn du mit mir in Kontakt treten willst,<br/> sende mir einfach eine Mail an: <i><b>elias.quaer@gmx.de</b></i></p>
+            <form action="message.php" method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+
+                <button class="submit" type="submit">Send Message</button>
+            </form>            
         </section>
         <section>
             <p class="nav"><a href="#page-top">Nach oben</a></p>
