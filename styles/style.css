@@ -114,8 +114,6 @@ figcaption {
 }
 
 h1 {
-  display: inline;
-  right: -20%;
   text-align: center;
   z-index: 0;
 }
@@ -129,9 +127,9 @@ h1 {
 }
 
 .lang {
-  display: inline;
+  display: flex;
   position: relative;
-  right: -48%;
+  left: 90%;
   z-index: 200;
   padding: 1% 2%;
   font-family: "Grape Nuts", cursive;
