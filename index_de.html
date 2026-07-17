@@ -58,17 +58,23 @@
         <section id="contact" class="text">
             <h2>Kontakt</h2>
             <form class="contact" action="message.php" method="POST">
+                <div class="field">
                 <label for="name">Name:</label>
                 <input type="text" id="name" name="name" required>
+                </div>
 
+                <div class="field">
                 <label for="email">Email:</label>
                 <input type="email" id="email" name="email" required>
+                </div>
 
-                <label for="message">Message:</label>
+                <div class="field">
+                <label for="message">Nachricht:</label>
                 <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
 
-                <button class="submit" type="submit">Send Message</button>
-            </form>            
+                <button class="submit" type="submit">Nachricht senden</button>
+            </form>         
         </section>
         <section>
             <p class="nav"><a href="#page-top">Nach oben</a></p>

@@ -98,8 +98,15 @@
   opacity: 0.75;
 }
 
-#contact:hover {
-  transform: translate(10%) scaleX(120%);
+.field {
+  transition: 0.25s ease-in-out;
+  will-change: transform;
+}
+
+.field:hover {
+  margin-top: 2.5%;
+  margin-bottom: 2.5%;
+  transform: translate(10%) scaleX(120%) scaleY(120%);
 }
 
 figcaption {
