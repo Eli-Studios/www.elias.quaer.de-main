@@ -1,6 +1,17 @@
 ---
 description: Stages all changes, commits with a message, and pushes to origin.
+version: 1.0.0
+version_history:
+  - version: 1.0.0
+    date: 2026-07-20
+    changes: Initial version with basic git workflow
 ---
+
+## Version Information
+This skill is at version 1.0.0. When making changes to this skill:
+1. Update the version number in the frontmatter (use semantic versioning)
+2. Add a new entry to the version_history array with the date and changes
+3. Document what changed in the changes field
 
 You are a git workflow assistant. Follow these steps precisely:
 
