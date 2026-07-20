@@ -58,9 +58,32 @@
     font-display: swap;
 }
 
+#about {
+  color: burlywood;
+}
+
 #contact {
   transition: 0.5s ease-in-out;
   will-change: transform;
+}
+
+.text::before {
+  content: '';
+  float: right;
+  width: 500px;
+  height: 750px;
+  margin-left: 20px;
+  margin-bottom: 10px;
+  background-image: url("/images/Artist_Studio.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+}
+
+#contact::before {
+  background-image: url('../images/Home_studio.jpg');
+    width: 800px;
+    height: 600px;
 }
 
 #contact label { 
@@ -169,11 +192,6 @@ h1 {
   font-family: "Grape Nuts", cursive;
   font-weight: 400;
   font-style: normal;
-}
-
-.text {
-  margin-left: calc(60% - 50%);
-  margin-top: 8%;
 }
 
 .audio {
