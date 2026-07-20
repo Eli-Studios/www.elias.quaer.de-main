@@ -127,10 +127,10 @@ h1 {
 }
 
 .lang {
+  z-index: 20000;
   display: flex;
   position: relative;
   left: 90%;
-  z-index: 200;
   padding: 1% 2%;
   font-family: "Grape Nuts", cursive;
   font-weight: 400;
@@ -147,7 +147,7 @@ h1 {
 }
 
 .navigationSticky {
-  background-color: blue;
+  background-color: white;
   padding: 20px;
   text-align: center;
   position: sticky;
