@@ -59,11 +59,23 @@
 }
 
 #about {
-  color: black
-;
+  background-image: url(/images/grand_piano_dorico_score.png);
+  background-color: white transparent;
+  color: whitesmoke;
+  padding: 5px 25px;
+  margin-left: 55px;
+  margin-right: 25px;
+  margin-top: 25px;
+  margin-bottom: 85px;
+  border-radius: 50px;
+  max-width: 100%;
+  height: auto;
 }
 
 #contact {
+  display: flexbox;
+  position: relative;
+  left: 39%;
   transition: 0.5s ease-in-out;
   will-change: transform;
 }
@@ -89,13 +101,13 @@
 
 #contact button {
   display: flex;
-  align-items: start;
-  font-size: 65%;
-  padding: 10px 20px;
-  background-color: white;
-  color: black;
+  position: relative;
+  font-size: 50%;
+  padding: 10px 15px;
+  background-color: black;
+  color: white;
   cursor: pointer; 
-  border: 1px solid #ccc; 
+  border: 5px solid black; 
   border-radius: 7px; 
   transition: 0.15s ease-in-out;
 }
@@ -132,12 +144,20 @@ h1 {
   padding: 0 5px;
 }
 
-.lang {
-  z-index: 20000;
+.sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
   display: flex;
-  position: relative;
-  left: 90%;
-  padding: 1% 2%;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  padding: 10px 0;
+}
+
+.lang {
+  position: absolute;
+  right: 20px;
   font-family: "Grape Nuts", cursive;
   font-weight: 400;
   font-style: normal;
@@ -153,13 +173,8 @@ h1 {
 }
 
 .navigationSticky {
-  background-color: white;
-  padding: 20px;
+  padding: 0;
   text-align: center;
-  position: sticky;
-  top: 0;  /* prevents overlap transparency */
-  padding: 10px 0;
-  z-index: 100;       /* keeps it above other content */
 }
 
 .sig {
@@ -215,10 +230,7 @@ body {
   z-index: 0;
   min-height: 125%;
   margin: 0;
-  padding: 0 2rem 2rem;
   font-size: 200%;
-  border: 5px solid #000000;
-  box-sizing: border-box;
   overscroll-behavior: smooth;
 }
 
@@ -244,13 +256,29 @@ html {
   transform: rotateY(180deg);
 }
 
+figure:has(> .studio) {
+  display: flex;
+  justify-content: center;
+}
+
+.studio {
+  margin-top: 25px;
+  margin-bottom: 85px;
+  margin-left: 85px;
+  margin-right: 55px;
+  border-radius: 50px;
+  max-width: 100%;
+  height: auto;
+}
+
 section {
 padding: 0% 0%;
 }
 
 .totop {
   position: relative;
-  top: 25px;
+  margin: 45px;
+  top: 50px;
 }
 
 h2 {
