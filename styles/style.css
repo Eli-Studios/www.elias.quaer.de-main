@@ -68,24 +68,6 @@
   will-change: transform;
 }
 
-.text::before {
-  content: '';
-  float: right;
-  width: 500px;
-  height: 750px;
-  margin-left: 20px;
-  margin-bottom: 10px;
-  background-image: url("/images/Artist_Studio.jpg");
-  background-size: cover;
-  background-position: center;
-  border-radius: 8px;
-}
-
-#contact::before {
-  background-image: url('../images/Home_studio.jpg');
-    width: 800px;
-    height: 600px;
-}
 
 #contact label { 
   display: flex; 
@@ -111,7 +93,7 @@
   font-size: 65%;
   padding: 10px 20px;
   background-color: white;
-  color: darkgreen;
+  color: black;
   cursor: pointer; 
   border: 1px solid #ccc; 
   border-radius: 7px; 
@@ -245,7 +227,7 @@ html {
 }
 
 
-img {
+.profile {
   z-index: 0;
   width: 25%;
   height: 25%;
@@ -257,7 +239,7 @@ img {
   transition: 0.5s ease-in-out;
 }
 
-img:hover {
+.profile:hover {
   opacity: 1;
   transform: rotateY(180deg);
 }
