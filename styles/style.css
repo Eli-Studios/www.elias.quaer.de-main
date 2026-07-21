@@ -76,23 +76,26 @@
   height: auto;
 }
 
-#contact {
+.contact {
   display: flexbox;
   position: relative;
-  left: 39%;
+  right: -38.25%;
+  margin-top: 70px;
+  flex-grow: auto;
+  flex-shrink: auto;
   transition: 0.5s ease-in-out;
   will-change: transform;
 }
 
 
-#contact label { 
+.contact label { 
   display: flex; 
   margin-bottom: 5px; 
   font-weight: normal;
   color: burlywood; 
 }
 
-#contact input[type="text"], #contact input[type="email"], #contact textarea {
+.contact input[type="text"], .contact input[type="email"], .contact textarea {
   display: flex;
   width: 90%; 
   max-width: 400px; 
@@ -103,7 +106,7 @@
   box-sizing: border-box;
 }
 
-#contact button {
+.contact button {
   display: flex;
   position: relative;
   font-size: 50%;
@@ -116,7 +119,7 @@
   transition: 0.15s ease-in-out;
 }
 
-#contact button:hover {
+.contact button:hover {
   opacity: 0.75;
 }
 
@@ -138,6 +141,8 @@ figcaption {
 h1 {
   text-align: center;
   z-index: 0;
+  color: black;
+  background-color: white;
 }
 
 .title {
@@ -148,6 +153,23 @@ h1 {
   padding: 0 5px;
 }
 
+@keyframes header-bg {
+  from {
+    background-color: transparent;
+  }
+  to {
+    background-color: rgba(0, 0, 0, 1);
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  .sticky-header {
+    animation: header-bg linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0px 500px;
+  }
+}
+
 .sticky-header {
   position: sticky;
   top: 0;
@@ -155,8 +177,8 @@ h1 {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: white;
-  padding: 10px 0;
+  padding-top: 15px;
+  padding-bottom: 15px;
 }
 
 .lang {
@@ -177,7 +199,7 @@ h1 {
 }
 
 .navigationSticky {
-  padding: 0;
+
   text-align: center;
 }
 
@@ -197,7 +219,7 @@ h1 {
 
 audio {
   width: min(25%);
-  background-color: rgba(255, 255, 255, 0.9);
+  background-color: rgba(0, 0, 0, 0);
 }
 
 .audio:hover {
@@ -235,6 +257,10 @@ html {
   scroll-behavior: smooth;
 }
 
+#page-top {
+  position: relative;
+  top: -50px;
+}
 
 .profile {
   z-index: 0;
@@ -274,15 +300,16 @@ padding: 0% 0%;
 
 .totop {
   position: relative;
-  margin: 45px;
+  margin: 35px;
   top: 50px;
 }
 
 h2 {
-  text-align: left;
+  text-align: center;
 }
 
 .music {
+  color: black;
   text-align: center;
 }
 
