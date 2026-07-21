@@ -8,17 +8,17 @@
     </head>
     <body>
         <div id="page-top"></div>
-        <header class="header">
-            <div class="lang">
-                <a href="index.html" class="lang">en</a>
-            </div>
-            <h1>Meine Leidenschaft: <span class="title">Musik</span></h1>
-            <a href="#about" class="nav">Über mich</a><span> | </span>
-            <a href="#music" class="nav">Musik</a><span> | </span>
-            <a href="#contact" class="nav">Kontakt</a>
-        </header>
+        <h1>Meine Leidenschaft: <span class="title">Musik</span></h1>
+        <div class="sticky-header">
+            <a href="index.html" class="lang">en</a>
+            <nav class="navigationSticky">
+                <a href="#about" class="nav">Über mich</a><span> | </span>
+                <a href="#music" class="nav">Musik</a><span> | </span>
+                <a href="#contact" class="nav">Kontakt</a>
+            </nav>
+        </div>
         <figure >
-            <img src="images/Profile02.png" alt="An uncolored profile image with a boy wearing a hoddy and headphones around his neck">
+            <img class="profile" src="images/Profile02.png" alt="An uncolored profile image with a boy wearing a hoddy and headphones around his neck">
         </figure>
         <section id="about" class="text">
             <h2>Über mich</h2>
@@ -55,6 +55,9 @@
                 <audio src="./media/Avatar_2_Trailer-Soundtrack.mp3" controls controlslist="nodownload"></audio>                    
             </figure>
         </section>
+        <figure>
+            <img class="studio" src="/images/music_production_panorama_30x9.png" alt="A homestudio monitor with a music production program open and hands playing a keyboard infront of it.">
+        </figure>
         <section id="contact" class="text">
             <h2>Kontakt</h2>
             <form class="contact" action="message.php" method="POST">
@@ -77,7 +80,7 @@
             </form>         
         </section>
         <section>
-            <p class="nav"><a href="#page-top">Nach oben</a></p>
+            <p class="nav"><a class="totop" href="#page-top">Nach oben</a></p>
         </section>    
     </body>
 </html>
