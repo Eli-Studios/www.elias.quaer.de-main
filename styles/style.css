@@ -325,9 +325,20 @@ padding: 0% 0%;
 }
 
 .totop {
-  position: relative;
-  margin: 35px;
-  top: 50px;
+  position: sticky;
+  top: 20px;
+  right: 20px;
+  margin-left: auto;
+  width: fit-content;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.2s ease-in-out;
+}
+
+.totop:hover {
+  background-color: rgba(220, 220, 220, 0.95);
 }
 
 h2 {
