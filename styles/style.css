@@ -60,23 +60,15 @@
 
 #about {
   color: black;
+  position: relative;
   margin-left: 55px;
   margin-right: 25px;
-  margin-top: 25px;
+  margin-top: 125px;
   margin-bottom: 85px;
 }
 
-.about-title {
-  color: white;
-  background-image:
-  linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
-  url(/images/grand_piano_dorico_score.png);
-  padding: 70px 25px;
-  background-position: center -30px;
-  background-blend-mode: multiply;
-  border-radius: 50px;
-  max-width: 100%;
-  height: auto;  
+.about-text {
+  margin-top: 70px;
 }
 
 .contact {
@@ -89,7 +81,6 @@
   transition: 0.5s ease-in-out;
   will-change: transform;
 }
-
 
 .contact label { 
   display: flex; 
@@ -229,7 +220,7 @@ audio {
   transform: scale(150%); 
 }
 
-a {
+#a {
   padding: 10px 20px;
   background-color: whitesmoke; 
   color: darkgreen; 
@@ -249,6 +240,7 @@ a:hover {
 
 /* Removed duplicate a block */
 body {
+  padding: 10px 25px;
   z-index: 0;
   min-height: 125%;
   margin: 0;
@@ -258,6 +250,8 @@ body {
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 115px;
+  overflow-x: hidden;
 }
 
 #page-top {
