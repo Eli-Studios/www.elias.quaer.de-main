@@ -184,12 +184,29 @@ h1 {
   text-decoration: none;
 }
 
+@keyframes youtube-logo-bg {
+  from {
+    background-color: whitesmoke;
+  }
+  to {
+    background-color: transparent;
+  }
+}
+
 .youtube-logo {
   position: absolute;
-  left: 20px;
+  width: 40px;
+  height: 40px;
+  left: 40px;
   display: flex;
   align-items: center;
+  padding: 8px 20px;
+  background-color: whitesmoke;
+  border-radius: 7px;
   transition: 0.15s ease-in-out;
+  animation: youtube-logo-bg linear both;
+  animation-timeline: scroll(root);
+  animation-range: 0px 100px;
 }
 
 .youtube-logo:hover {
