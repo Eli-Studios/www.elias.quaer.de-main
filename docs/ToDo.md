@@ -1,0 +1,1 @@
+- [x] add youtube logo on the left side of the navigation header that links to the youtubt channel: https://www.youtube.com/@Mukkimusic-v7s

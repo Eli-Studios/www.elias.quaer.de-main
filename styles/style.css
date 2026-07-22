@@ -184,6 +184,19 @@ h1 {
   text-decoration: none;
 }
 
+.youtube-logo {
+  position: absolute;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  transition: 0.15s ease-in-out;
+}
+
+.youtube-logo:hover {
+  opacity: 0.75;
+  transform: translate(3.5px, -3.5px);
+}
+
 .nav {
   text-align: center;
   font-family: "Grape Nuts", cursive;
