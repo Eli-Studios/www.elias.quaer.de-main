@@ -59,21 +59,24 @@
 }
 
 #about {
-  color: whitesmoke;
-  padding: 5px 25px;
-  background-image:
-    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
-    url(/images/grand_piano_dorico_score.png);
-  background-color: white;
-  background-position: center -30px;
-  background-blend-mode: multiply;
+  color: black;
   margin-left: 55px;
   margin-right: 25px;
   margin-top: 25px;
   margin-bottom: 85px;
+}
+
+.about-title {
+  color: white;
+  background-image:
+  linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+  url(/images/grand_piano_dorico_score.png);
+  padding: 70px 25px;
+  background-position: center -30px;
+  background-blend-mode: multiply;
   border-radius: 50px;
   max-width: 100%;
-  height: auto;
+  height: auto;  
 }
 
 .contact {
