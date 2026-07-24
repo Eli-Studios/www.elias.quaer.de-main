@@ -1,5 +1,9 @@
 <?php
 // message.php: Script zur Verarbeitung des Kontaktformulars und Versand per E-Mail.
+require __DIR__ . '/vendor/autoload.php';
+use PHPMailer\\PHPMailer\\PHPMailer;
+use PHPMailer\\PHPMailer\\Exception;
+
 if ($_SERVER["REQUEST_METHOD"] != "POST") {
     // Nur auf POST-Anfragen reagieren
     header("Location: index.html?status=error&message=Invalid request method.");
@@ -27,19 +31,31 @@ $message_body .= "Name: $name\n";
 $message_body .= "E-Mail: $email\n\n";
 $message_body .= "Nachricht:\n$nachricht\n";
 
-// 5. Header für die E-Mail hinzufügen, um das Absender-Problem zu vermeiden
-// Wichtig: Die Domain 'noreply@deine-website.de' muss durch eine echte Domain ersetzt werden.
-$headers = "From: Web Form <noreply@deine-website.de>" . "\r\n";
-$headers .= "Reply-To: $email" . "\r\n";
+// 5. E-Mail senden mit PHPMailer
+$mail = new PHPMailer(true);
 
-// 6. E-Mail senden
-if (mail($recipient, $subject, $message_body, "From: noreply@deine-website.de" . "\r\n" . "Reply-To: $email" . "\r\n")) {
-    // Erfolg
+$mail->SMTPDebug = 0; // Set to 2 for debugging
+$mail->isSMTP();
+$mail->Host = 'smtp.gmx.com';
+$mail->SMTPAuth = true;
+$mail->Username = 'elias.quaer@gmx.de';
+$mail->Password = 'cz}JMsZ0964AlwsX'; // TODO: Enter your actual GMX SMTP password here
+$mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
+$mail->Port = 587;
+
+$mail->setFrom('noreply@deine-website.de', 'Web Form');
+$mail->addAddress($recipient);
+$mail->addReplyTo($email, $name);
+
+$mail->isHTML(false);
+$mail->Subject = $subject;
+$mail->Body = $message_body;
+
+try {
+    $mail->send();
     header("Location: index.html?status=success&message=Ihre Nachricht wurde erfolgreich gesendet und wird bald bearbeitet.");
-
-    } else {
-    // Fehler beim Senden
-    header("Location: index.html?status=error&message=Es ist ein technischer Fehler beim Senden Ihrer Nachricht aufgetreten. Bitte versuchen Sie es später erneut.");
+    exit;
+} catch (Exception $e) {
+    header("Location: index.html?status=error&message=Es ist ein technischer Fehler beim Senden Ihrer Nachricht aufgetreten: " . $mail->ErrorInfo);
+    exit;
 }
-
-exit;
