@@ -255,7 +255,7 @@
   color: white;
   cursor: pointer; 
   border: 5px solid black; 
-  border-radius: 7px; 
+  border-radius: 7px;
   transition: 0.15s ease-in-out;
 }
 
@@ -302,14 +302,6 @@ h1 {
   }
 }
 
-@supports (animation-timeline: scroll()) {
-  .sticky-header {
-    animation: header-bg linear both;
-    animation-timeline: scroll(root);
-    animation-range: 0px 500px;
-  }
-}
-
 .sticky-header {
   position: sticky;
   top: 0;
@@ -319,6 +311,9 @@ h1 {
   align-items: center;
   padding-top: 0.9375rem;
   padding-bottom: 0.9375rem;
+  animation: header-bg linear both;
+  animation-timeline: scroll(root);
+  animation-range: 0px 500px;
 }
 
 @keyframes lang {
@@ -348,14 +343,9 @@ h1 {
   font-style: normal;
   text-decoration: none;
   transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
-}
-
-@supports (animation-timeline: scroll()) {
-  .lang {
-    animation: lang linear both;
-    animation-timeline: scroll(root);
-    animation-range: 0px 100px;
-  }
+  animation: lang linear both;
+  animation-timeline: scroll(root);
+  animation-range: 0px 100px;
 }
 
 .lang:hover {
@@ -388,14 +378,9 @@ h1 {
   background-color: whitesmoke;
   border-radius: 7px;
   transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
-}
-
-@supports (animation-timeline: scroll()) {
-  .youtube-logo {
-    animation: youtube-logo-bg linear both;
-    animation-timeline: scroll(root);
-    animation-range: 0px 100px;
-  }
+  animation: youtube-logo-bg linear both;
+  animation-timeline: scroll(root);
+  animation-range: 0px 100px;
 }
 
 .youtube-logo:hover {
