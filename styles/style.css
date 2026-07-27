@@ -139,6 +139,10 @@
     display: flex;
   }
 
+  .hamburger-line {
+    background-color: white;
+  }
+
   .lang, .youtube-logo, .navigationSticky {
     transform: translateX(0);
     transition: transform 0.3s ease;
@@ -242,6 +246,19 @@
     padding-bottom: 7%;
     padding-top: 50%;
   }
+
+  .contact {
+    right: 0%;
+    left: 12.5%;
+    width: 100%;
+    padding: 0 1rem;
+    box-sizing: border-box;
+  }
+
+  .contact input[type="text"], .contact input[type="email"], .contact textarea {
+    width: 75%;
+    max-width: none;
+  }
 }
 
 .contact button {
@@ -283,6 +300,12 @@ h1 {
   z-index: 0;
   color: black;
   background-color: white;
+  margin-top: 0%;
+  margin-bottom: 0%;
+  padding-top: 5%;
+  padding-bottom: 5%;
+  padding-left: 5%;
+  padding-right: 5%;
 }
 
 .title {
@@ -311,9 +334,7 @@ h1 {
   align-items: center;
   padding-top: 0.9375rem;
   padding-bottom: 0.9375rem;
-  animation: header-bg linear both;
-  animation-timeline: scroll(root);
-  animation-range: 0px 500px;
+  background-color: rgba(0, 0, 0, 1);
 }
 
 @keyframes lang {
@@ -339,13 +360,10 @@ h1 {
   border-radius: 10%;
   font-family: "Grape Nuts", cursive;
   font-weight: 400;
-  color: darkgreen;
+  color: white;
   font-style: normal;
   text-decoration: none;
   transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
-  animation: lang linear both;
-  animation-timeline: scroll(root);
-  animation-range: 0px 100px;
 }
 
 .lang:hover {
@@ -375,12 +393,9 @@ h1 {
   display: flex;
   align-items: right;
   padding: 0.5rem 1.25rem;
-  background-color: whitesmoke;
+  background-color: transparent;
   border-radius: 7px;
   transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
-  animation: youtube-logo-bg linear both;
-  animation-timeline: scroll(root);
-  animation-range: 0px 100px;
 }
 
 .youtube-logo:hover {
@@ -425,8 +440,8 @@ audio {
 
 #a {
   padding: 10px 20px;
-  background-color: whitesmoke; 
-  color: darkgreen; 
+  background-color: black; 
+  color: white; 
   border-radius: 7px;
   border-color: black; 
   cursor: pointer;
@@ -458,6 +473,10 @@ body {
     display: none;
   }
 
+  .hamburger-line {
+    background-color: darkgreen;
+  }
+
   .lang, .youtube-logo, .navigationSticky {
     transform: none !important;
   }
@@ -468,6 +487,43 @@ body {
     flex-direction: row;
     background-color: transparent;
     padding: 0;
+  }
+
+  .sticky-header {
+    background-color: transparent;
+    animation: header-bg linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0px 500px;
+  }
+
+  .lang {
+    color: darkgreen;
+    animation: lang linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0px 100px;
+  }
+
+  .youtube-logo {
+    background-color: whitesmoke;
+    animation: youtube-logo-bg linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0px 100px;
+  }
+
+  #a {
+    background-color: whitesmoke;
+    color: darkgreen;
+  }
+
+  h1 {
+    color: black;
+    background-color: white;
+  }
+
+  .totop {
+    animation: fade-in linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0px 200px;
   }
 }
 
@@ -534,9 +590,7 @@ padding: 0% 0%;
   border-radius: 5px;
   text-decoration: none;
   font-size: 60%;
-  animation: fade-in linear both;
-  animation-timeline: scroll(root);
-  animation-range: 0px 200px;
+  opacity: 1;
   transition: 0.2s ease-in-out;
 }
 
