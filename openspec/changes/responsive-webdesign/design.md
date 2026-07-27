@@ -11,7 +11,6 @@ The website is a personal portfolio for a musician, featuring a sticky header wi
 
 **Non-Goals:**
 - Redesigning the visual aesthetic
-- Adding new features or sections
 - Changing the font choices or color scheme
 
 ## Decisions
@@ -24,11 +23,13 @@ The website is a personal portfolio for a musician, featuring a sticky header wi
    - Desktop: 1025px - 1440px
    - Large: > 1440px
 
-3. **Unit conversion**: Replace fixed px values with rem units (1rem = 16px base) for typography and spacing. Use % and vw for widths where appropriate.
+3. **Unit conversion**: Replace fixed px values with rem units (1rem = 16px base) for typography and spacing. Use % and vw for widths where appropriate. Desktop base font-size is 20px (1.25rem), scaled down for mobile/tablet.
 
 4. **Layout approach**: Keep existing flexbox for header, convert absolute positioning to responsive alternatives using max-width containers and auto margins.
 
-5. **Navigation**: Keep horizontal nav on all sizes but reduce padding/spacing on mobile. Navigation items already use flexbox which adapts well.
+5. **Navigation**: On mobile (<600px), hide navigation links, youtube logo, and language switcher. Show a hamburger button instead. When toggled, nav links appear with a horizontal scroll animation while youtube/lang hide with a horizontal scroll animation. On desktop (≥1025px), keep original horizontal layout.
+
+6. **Mobile animations**: Use CSS transitions with transform: translateX() for horizontal scroll effects. Nav slides in from left, youtube/lang slide out to right. Toggle via a hamburger button class.
 
 ## Risks / Trade-offs
 

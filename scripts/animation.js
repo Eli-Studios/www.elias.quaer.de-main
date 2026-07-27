@@ -8,3 +8,25 @@ window.addEventListener('load', () => {
         sessionStorage.removeItem('scrollPos');
     }
 });
+
+// Hamburger menu toggle
+const hamburger = document.querySelector('.hamburger');
+const nav = document.querySelector('.navigationSticky');
+const lang = document.querySelector('.lang');
+const youtube = document.querySelector('.youtube-logo');
+
+if (hamburger) {
+    hamburger.addEventListener('click', () => {
+        const isOpen = hamburger.classList.toggle('active');
+        nav.classList.toggle('nav-open');
+        hamburger.setAttribute('aria-expanded', isOpen);
+
+        if (isOpen) {
+            lang.classList.add('hidden-mobile');
+            youtube.classList.add('hidden-mobile');
+        } else {
+            lang.classList.remove('hidden-mobile');
+            youtube.classList.remove('hidden-mobile');
+        }
+    });
+}

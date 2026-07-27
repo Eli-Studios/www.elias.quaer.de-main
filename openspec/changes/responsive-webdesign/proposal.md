@@ -7,15 +7,16 @@ The website currently uses fixed pixel values and absolute positioning without a
 - Add CSS media queries to adapt layout for mobile, tablet, desktop, and large screens
 - Replace fixed pixel values with relative units (rem, em, %, vw/vh)
 - Convert absolute positioning to flexible layouts (flexbox/grid where appropriate)
-- Make navigation responsive (stack on mobile, horizontal on desktop)
-- Scale typography proportionally across screen sizes
+- Scale font-size responsively: 20px (1.25rem) desktop, adapted for mobile/tablet, and scaled for large screens (≥1440px)
+- Add hamburger menu for mobile navigation (replacing reduced-padding approach)
+- Add horizontal scroll animations for nav show/hide and youtube/lang hide on mobile
 - Ensure images and media elements scale properly
 
 ## Capabilities
 
 ### New Capabilities
 - `responsive-layout`: CSS media queries and flexible layouts for all screen sizes
-- `mobile-navigation`: Responsive navigation that adapts to small screens
+- `mobile-navigation`: Hamburger menu for mobile with horizontal scroll animations for nav, youtube, and language switcher
 
 ### Modified Capabilities
 

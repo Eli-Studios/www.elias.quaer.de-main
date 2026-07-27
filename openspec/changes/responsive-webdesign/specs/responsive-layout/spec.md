@@ -5,11 +5,19 @@ The system SHALL use relative units (rem) for all font sizes, scaling proportion
 
 #### Scenario: Mobile font sizing
 - **WHEN** viewport width is less than 600px
-- **THEN** base font size SHALL be 14px (0.875rem)
+- **THEN** base font size SHALL be 12px (0.75rem)
+
+#### Scenario: Tablet font sizing
+- **WHEN** viewport width is between 600px and 1024px
+- **THEN** base font size SHALL be 16px (1rem)
 
 #### Scenario: Desktop font sizing
-- **WHEN** viewport width is 1025px or greater
-- **THEN** base font size SHALL be 16px (1rem)
+- **WHEN** viewport width is 1025px or greater but less than 1440px
+- **THEN** base font size SHALL be 20px (1.25rem)
+
+#### Scenario: Large screen font sizing
+- **WHEN** viewport width is 1440px or greater
+- **THEN** base font size SHALL be 22px (1.375rem)
 
 ### Requirement: Responsive spacing
 The system SHALL use relative units for margins and padding, adapting to screen size.

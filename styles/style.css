@@ -61,10 +61,10 @@
 #about {
   color: black;
   position: relative;
-  margin-left: 55px;
-  margin-right: 25px;
-  margin-top: 125px;
-  margin-bottom: 85px;
+  margin-left: 3.4375rem;
+  margin-right: 1.5625rem;
+  margin-top: 7.8125rem;
+  margin-bottom: 5.3125rem;
 }
 
 .about-text {
@@ -75,7 +75,7 @@
   display: flexbox;
   position: relative;
   right: -38.25%;
-  margin-top: 70px;
+  margin-top: 4.375rem;
   flex-grow: auto;
   flex-shrink: auto;
   transition: 0.5s ease-in-out;
@@ -98,6 +98,150 @@
   border: 1px solid #ccc; 
   border-radius: 4px; 
   box-sizing: border-box;
+}
+
+/* Hamburger button - hidden by default on desktop */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  z-index: 200;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hamburger-line {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background-color: darkgreen;
+  border-radius: 2px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Hamburger open state - X icon */
+.hamburger.active .hamburger-line:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.hamburger.active .hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active .hamburger-line:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+@media (max-width: 600px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .lang, .youtube-logo, .navigationSticky {
+    transform: translateX(0);
+    transition: transform 0.3s ease;
+  }
+
+  .lang.hidden-mobile, .youtube-logo.hidden-mobile {
+    transform: translateX(100%);
+  }
+
+  .navigationSticky.hidden-mobile {
+    transform: translateX(-100%);
+    font-size: 150%;
+  }
+
+  .lang, .youtube-logo {
+    position: absolute;
+  }
+
+  .navigationSticky {
+    position: absolute;
+    left: 0;
+    top: 100%;
+    width: 100%;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.95);
+    padding: 1rem;
+    box-sizing: border-box;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    font-size: 150%;
+  }
+
+  .navigationSticky.nav-open {
+    transform: translateX(0);
+    font-size: 150%;
+  }
+
+  .lang {
+    right: 1rem;
+    font-size: 150%;
+    padding-bottom: 50%;
+  }
+
+  .youtube-logo {
+    right: 0.5rem;
+  }
+
+  .navigationSticky {
+    font-size:200%;
+  }
+
+  h1 {
+    font-size: 200%;
+  }
+
+  audio {
+    width: min(80%);
+  }
+
+  .contact {
+    right: 0;
+    width: 100%;
+    padding: 0 1rem;
+    box-sizing: border-box;
+  }
+
+  .contact input[type="text"], .contact input[type="email"], .contact textarea {
+    width: 100%;
+    max-width: none;
+  }
+
+  #about {
+    margin-left: 1rem;
+    margin-right: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .studio {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  body {
+    font-size: 200%;
+  }
+
+  #about {
+    margin-left: 2rem;
+    margin-right: 1.5rem;
+  }
+
+  .studio {
+    margin-left: 2rem;
+    margin-right: 2rem;
+  }
+
+  .lang {
+    padding-bottom: 7%;
+    padding-top: 50%;
+  }
 }
 
 .contact button {
@@ -173,8 +317,8 @@ h1 {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding-top: 15px;
-  padding-bottom: 15px;
+  padding-top: 0.9375rem;
+  padding-bottom: 0.9375rem;
 }
 
 @keyframes lang {
@@ -189,24 +333,29 @@ h1 {
 }
 
 .lang {
-  width: 36px;
-  height: 36px;
+  width: 2.25rem;
+  height: 2.25rem;
   position: absolute;
-  right: 90px;
-  padding-top: 5px;
-  padding-bottom: 15px;
-  padding-right: 20px;
-  padding-left: 20px;
+  right: 5.625rem;
+  padding-top: 0.1rem;
+  padding-bottom: 1.0rem;
+  padding-right: 1.25rem;
+  padding-left: 1.25rem;
   border-radius: 10%;
   font-family: "Grape Nuts", cursive;
   font-weight: 400;
   color: darkgreen;
   font-style: normal;
   text-decoration: none;
-  animation: lang linear both;
-  animation-timeline: scroll(root);
-  animation-range: 0px 100px;
-  transition: 0.15s ease-in-out;
+  transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
+}
+
+@supports (animation-timeline: scroll()) {
+  .lang {
+    animation: lang linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0px 100px;
+  }
 }
 
 .lang:hover {
@@ -230,18 +379,23 @@ h1 {
 
 .youtube-logo {
   position: absolute;
-  width: 40px;
-  height: 40px;
-  right: 20px;
+  width: 2.5rem;
+  height: 2.5rem;
+  right: 1.25rem;
   display: flex;
   align-items: right;
-  padding: 8px 20px;
+  padding: 0.5rem 1.25rem;
   background-color: whitesmoke;
   border-radius: 7px;
-  transition: 0.15s ease-in-out;
-  animation: youtube-logo-bg linear both;
-  animation-timeline: scroll(root);
-  animation-range: 0px 100px;
+  transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
+}
+
+@supports (animation-timeline: scroll()) {
+  .youtube-logo {
+    animation: youtube-logo-bg linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0px 100px;
+  }
 }
 
 .youtube-logo:hover {
@@ -254,11 +408,10 @@ h1 {
   font-family: "Grape Nuts", cursive;
   font-weight: 400;
   font-style: normal;
-  transition: 0.15s ease-in-out;
+  transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
 }
 
 .navigationSticky {
-
   text-align: center;
 }
 
@@ -293,9 +446,8 @@ audio {
   border-color: black; 
   cursor: pointer;
   text-decoration-line: none;
-  transition: 0.15s ease-in-out;
-  display: inline-block; /* Ensures transform works on links */
-  will-change: transform; /* Helps performance and triggers hardware acceleration */
+  transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
+  display: inline-block;
 }
 
 a:hover {
@@ -308,8 +460,36 @@ body {
   z-index: 0;
   min-height: 125%;
   margin: 0;
-  font-size: 200%;
+  font-size: 150%;
   overscroll-behavior: smooth;
+}
+
+@media (min-width: 1025px) {
+  body {
+    font-size: 200%;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  .lang, .youtube-logo, .navigationSticky {
+    transform: none !important;
+  }
+
+  .navigationSticky {
+    position: static;
+    width: auto;
+    flex-direction: row;
+    background-color: transparent;
+    padding: 0;
+  }
+}
+
+@media (min-width: 1440px) {
+  body {
+    font-size: 250%;
+  }
 }
 
 html {
@@ -330,7 +510,7 @@ html {
   display: block;
   margin: 0 auto;
   opacity: 0.6;
-  margin-top: 50px;
+  margin-top: 3.125rem;
   border-radius: 50%;
   transition: 0.5s ease-in-out;
 }
@@ -346,10 +526,10 @@ figure:has(> .studio) {
 }
 
 .studio {
-  margin-top: 25px;
-  margin-bottom: 85px;
-  margin-left: 85px;
-  margin-right: 55px;
+  margin-top: 1.5625rem;
+  margin-bottom: 5.3125rem;
+  margin-left: 5.3125rem;
+  margin-right: 3.4375rem;
   border-radius: 50px;
   max-width: 100%;
   height: auto;
@@ -361,11 +541,11 @@ padding: 0% 0%;
 
 .totop {
   position: fixed;
-  bottom: 15px;
-  right: 10px;
+  bottom: 0.9375rem;
+  right: 0.625rem;
   z-index: 1000;
   background-color: rgba(255, 255, 255, 0.9);
-  padding: 8px 16px;
+  padding: 0.5rem 1rem;
   border-radius: 5px;
   text-decoration: none;
   font-size: 60%;
