@@ -48,7 +48,7 @@
 
 @font-face {
     font-family: 'Grape Nuts';
-    src: url('..fonts/Grape Nuts/GrapeNuts-Regular.eot');
+    src: url('../fonts/Grape Nuts/GrapeNuts-Regular.eot');
     src: url('../fonts/Grape Nuts/GrapeNuts-Regular.eot?#iefix') format('embedded-opentype'),
         url('../fonts/Grape Nuts/GrapeNuts-Regular.woff2') format('woff2'),
         url('../fonts/Grape Nuts/GrapeNuts-Regular.woff') format('woff'),
@@ -72,7 +72,7 @@
 }
 
 .contact {
-  display: flexbox;
+  display: flex;
   position: relative;
   right: -38.25%;
   margin-top: 4.375rem;
@@ -157,20 +157,13 @@
     font-size: 150%;
   }
 
-  .lang, .youtube-logo {
-    position: absolute;
+  .nav {
+    background-color: black; 
+    color: white; 
   }
 
-  .sticky-header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding-top: 0.9375rem;
-    padding-bottom: 0.9375rem;
-    background-color: black;
+  .lang, .youtube-logo {
+    position: absolute;
   }
 
   .navigationSticky {
@@ -193,15 +186,14 @@
   }
 
   .lang {
+    padding-top: 0.1rem;
+    padding-bottom: 3rem;
     right: 1rem;
     font-size: 150%;
-    padding-bottom: 50%;
-    color: white;
   }
 
   .youtube-logo {
     right: 0.5rem;
-    background: none;
   }
 
   .navigationSticky {
@@ -239,12 +231,14 @@
     margin-left: 1rem;
     margin-right: 1rem;
   }
+
+  .lang {
+    display: absolute;
+    bottom: 0.25rem;
+  }
 }
 
 @media (min-width: 601px) and (max-width: 1024px) {
-  body {
-    font-size: 200%;
-  }
 
   #about {
     margin-left: 2rem;
@@ -254,11 +248,6 @@
   .studio {
     margin-left: 2rem;
     margin-right: 2rem;
-  }
-
-  .lang {
-    padding-bottom: 7%;
-    padding-top: 50%;
   }
 
   .contact {
@@ -272,6 +261,19 @@
   .contact input[type="text"], .contact input[type="email"], .contact textarea {
     width: 75%;
     max-width: none;
+  }
+
+  .lang {
+    bottom: 0.4rem;
+  }
+
+  .nav {
+    background-color: transparent; 
+    color: white; 
+  } 
+
+  .navigationSticky {
+    position: sticky;
   }
 }
 
@@ -330,6 +332,15 @@ h1 {
   padding: 0 5px;
 }
 
+@keyframes header-bg {
+  from {
+    background-color: transparent;
+  }
+  to {
+    background-color: rgba(0, 0, 0, 1);
+  }
+}
+
 .sticky-header {
   position: sticky;
   top: 0;
@@ -352,14 +363,13 @@ h1 {
     color: white;
   }
 }
-}
 
 .lang {
   width: 2.25rem;
   height: 2.25rem;
   position: absolute;
   right: 5.625rem;
-  padding-top: 0.35rem;
+  padding-top: 0.45rem;
   padding-bottom: 0.9rem;
   padding-right: 1.25rem;
   padding-left: 1.25rem;
@@ -382,6 +392,15 @@ h1 {
   right: 90px;
 }
 
+@keyframes youtube-logo-bg {
+  from {
+    background-color: whitesmoke;
+  }
+  to {
+    background-color: transparent;
+  }
+}
+
 .youtube-logo {
   position: absolute;
   width: 2.5rem;
@@ -398,14 +417,6 @@ h1 {
 .youtube-logo:hover {
   opacity: 0.75;
   transform: translate(3.5px, -3.5px);
-}
-
-.nav {
-  text-align: center;
-  font-family: "Grape Nuts", cursive;
-  font-weight: 400;
-  font-style: normal;
-  transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
 }
 
 .navigationSticky {
@@ -435,16 +446,20 @@ audio {
   transform: scale(150%); 
 }
 
-#a {
+.nav {
+  display: inline-block;
+  text-align: center;
+  text-decoration-line: none;
+  font-family: "Grape Nuts", cursive;
+  font-weight: 400;
+  font-style: normal;
   padding: 10px 20px;
-  background-color: black; 
-  color: white; 
+  background-color: whitesmoke; 
+  color: darkgreen; 
   border-radius: 7px;
   border-color: black; 
   cursor: pointer;
-  text-decoration-line: none;
   transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
-  display: inline-block;
 }
 
 a:hover {
@@ -476,43 +491,14 @@ body {
 
   .lang, .youtube-logo, .navigationSticky {
     transform: none !important;
-    animation: lang linear both;
-    animation-timeline: scroll(root);
-    animation-range: 0px 100px;
-    z-index: 200;
-  }
-
-  @keyframes header-bg {
-    from {
-      background-color: transparent;
-    }
-    to {
-      background-color: rgba(0, 0, 0, 1);
-    }
-  }
-
-  .sticky-header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding-top: 0.9375rem;
-    padding-bottom: 0.9375rem;
-    animation: header-bg linear both;
-    animation-timeline: scroll(root);
-    animation-range: 0px 500px;
   }
 
   .navigationSticky {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: 0%;
+    position: static;
+    width: auto;
+    flex-direction: row;
+    background-color: transparent;
+    padding: 0;
   }
 
   .sticky-header {
