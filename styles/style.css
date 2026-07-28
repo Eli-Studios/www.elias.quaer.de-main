@@ -72,18 +72,13 @@
 }
 
 .contact {
-  display: flex;
-  position: relative;
-  right: -38.25%;
   margin-top: 4.375rem;
-  flex-grow: auto;
-  flex-shrink: auto;
+  margin-left: 4%;
   transition: 0.5s ease-in-out;
   will-change: transform;
 }
 
-.contact label { 
-  display: flex; 
+.contact label {  
   margin-bottom: 5px; 
   font-weight: normal;
   color: burlywood; 
@@ -259,8 +254,7 @@
   }
 
   .contact input[type="text"], .contact input[type="email"], .contact textarea {
-    width: 75%;
-    max-width: none;
+    max-width: 100%;
   }
 
   .lang {
@@ -304,7 +298,7 @@
 .field:hover {
   margin-top: 2.5%;
   margin-bottom: 2.5%;
-  transform: translate(10%) scaleX(120%) scaleY(120%);
+  transform: translate(10%) scaleX(100%) scaleY(120%);
 }
 
 figcaption {
@@ -443,7 +437,7 @@ audio {
 }
 
 .audio:hover {
-  transform: scale(150%); 
+  transform: scale(100%); 
 }
 
 .nav {
@@ -548,7 +542,6 @@ body {
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 115px;
-  overflow-x: hidden;
 }
 
 #page-top {
