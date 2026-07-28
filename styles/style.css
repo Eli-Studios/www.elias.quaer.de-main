@@ -161,6 +161,18 @@
     position: absolute;
   }
 
+  .sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 0.9375rem;
+    padding-bottom: 0.9375rem;
+    background-color: black;
+  }
+
   .navigationSticky {
     position: absolute;
     left: 0;
@@ -184,10 +196,12 @@
     right: 1rem;
     font-size: 150%;
     padding-bottom: 50%;
+    color: white;
   }
 
   .youtube-logo {
     right: 0.5rem;
+    background: none;
   }
 
   .navigationSticky {
@@ -316,15 +330,6 @@ h1 {
   padding: 0 5px;
 }
 
-@keyframes header-bg {
-  from {
-    background-color: transparent;
-  }
-  to {
-    background-color: rgba(0, 0, 0, 1);
-  }
-}
-
 .sticky-header {
   position: sticky;
   top: 0;
@@ -346,6 +351,7 @@ h1 {
     background-color: transparent;
     color: white;
   }
+}
 }
 
 .lang {
@@ -374,15 +380,6 @@ h1 {
 .lang-stroke {
   position: absolute;
   right: 90px;
-}
-
-@keyframes youtube-logo-bg {
-  from {
-    background-color: whitesmoke;
-  }
-  to {
-    background-color: transparent;
-  }
 }
 
 .youtube-logo {
@@ -479,14 +476,43 @@ body {
 
   .lang, .youtube-logo, .navigationSticky {
     transform: none !important;
+    animation: lang linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0px 100px;
+    z-index: 200;
+  }
+
+  @keyframes header-bg {
+    from {
+      background-color: transparent;
+    }
+    to {
+      background-color: rgba(0, 0, 0, 1);
+    }
+  }
+
+  .sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 0.9375rem;
+    padding-bottom: 0.9375rem;
+    animation: header-bg linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0px 500px;
   }
 
   .navigationSticky {
-    position: static;
-    width: auto;
-    flex-direction: row;
-    background-color: transparent;
-    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0%;
   }
 
   .sticky-header {
