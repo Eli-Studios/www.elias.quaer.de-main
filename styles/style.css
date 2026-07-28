@@ -458,7 +458,7 @@ body {
   min-height: 125%;
   margin: 0;
   font-size: 150%;
-  overscroll-behavior: smooth;
+  overscroll-behavior: hidden;
 }
 
 @media (min-width: 1025px) {
