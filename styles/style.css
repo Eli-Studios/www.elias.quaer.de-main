@@ -160,18 +160,6 @@ h2 {
     transition: transform 0.3s ease, opacity 0.3s ease;
   }
 
-  .lang.hidden-mobile {
-    transform: translateX(200px);
-    opacity: 0;
-    pointer-events: none;
-  }
-
-  .youtube-logo.hidden-mobile {
-    transform: translateX(200px);
-    opacity: 0;
-    pointer-events: none;
-  }
-
   .navigationSticky {
     position: absolute;
     left: 0;
@@ -182,7 +170,7 @@ h2 {
     padding: 1rem;
     box-sizing: border-box;
     transform: translateX(-100%);
-    font-size: 100%;
+    font-size: 110%;
   }
 
   .navigationSticky.nav-open {
@@ -639,6 +627,7 @@ padding: 0% 0%;
   background-color: black;
   color: white;
   padding: 0.5rem 1rem;
+  padding-bottom: 0.6rem;
   border-radius: 5px;
   text-decoration: none;
   font-size: 60%;
