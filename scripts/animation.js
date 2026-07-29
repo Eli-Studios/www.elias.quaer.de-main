@@ -14,6 +14,7 @@ const hamburger = document.querySelector('.hamburger');
 const nav = document.querySelector('.navigationSticky');
 const lang = document.querySelector('.lang');
 const youtube = document.querySelector('.youtube-logo');
+const header = document.querySelector('.sticky-header');
 
 if (hamburger) {
     hamburger.addEventListener('click', () => {
@@ -24,9 +25,13 @@ if (hamburger) {
         if (isOpen) {
             lang.classList.add('hidden-mobile');
             youtube.classList.add('hidden-mobile');
+            const next = header.nextElementSibling;
+            if (next) next.style.marginTop = nav.scrollHeight + 'px';
         } else {
             lang.classList.remove('hidden-mobile');
             youtube.classList.remove('hidden-mobile');
+            const next = header.nextElementSibling;
+            if (next) next.style.marginTop = '';
         }
     });
 }

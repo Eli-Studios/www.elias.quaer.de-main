@@ -172,6 +172,7 @@ h2 {
     position: absolute;
     left: 0;
     right: auto;
+    top: 100%;
     width: 100%;
     background-color: rgba(0, 0, 0, 0.95);
     padding: 1rem;
