@@ -154,8 +154,6 @@ h2 {
     background-color: black; 
     color: white; 
   }
-  
-  /*hallo*/
 
   .lang, .youtube-logo {
     position: absolute;
@@ -184,8 +182,7 @@ h2 {
     padding: 1rem;
     box-sizing: border-box;
     transform: translateX(-100%);
-    transition: transform 0s ease;
-    font-size: 150%;
+    font-size: 100%;
   }
 
   .navigationSticky.nav-open {
