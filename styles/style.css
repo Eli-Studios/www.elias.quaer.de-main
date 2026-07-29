@@ -134,26 +134,16 @@ h2 {
 }
 
 @media (max-width: 600px) {
+  .sticky-header {
+    justify-content: flex-end;
+  }
+
   .hamburger {
     display: flex;
   }
 
   .hamburger-line {
     background-color: white;
-  }
-
-  .lang, .youtube-logo, .navigationSticky {
-    transform: translateX(0);
-    transition: transform 0.3s ease;
-  }
-
-  .lang.hidden-mobile, .youtube-logo.hidden-mobile {
-    transform: translateX(100%);
-  }
-
-  .navigationSticky.hidden-mobile {
-    transform: translateX(-100%);
-    font-size: 94%;
   }
 
   .nav {
@@ -163,25 +153,36 @@ h2 {
 
   .lang, .youtube-logo {
     position: absolute;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .lang.hidden-mobile {
+    transform: translateX(200px);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .youtube-logo.hidden-mobile {
+    transform: translateX(200px);
+    opacity: 0;
+    pointer-events: none;
   }
 
   .navigationSticky {
     position: absolute;
-    left: 0;
-    top: 100%;
+    right: 0;
+    left: auto;
     width: 100%;
-    flex-direction: column;
     background-color: rgba(0, 0, 0, 0.95);
     padding: 1rem;
     box-sizing: border-box;
-    transform: translateX(-100%);
+    transform: translateX(100%);
     transition: transform 0.3s ease;
-    font-size: 150%;
+    font-size: 90%;
   }
 
   .navigationSticky.nav-open {
     transform: translateX(0);
-    font-size: 92%;
   }
 
   .lang {
@@ -195,10 +196,6 @@ h2 {
 
   .youtube-logo {
     right: 0.5rem;
-  }
-
-  .navigationSticky {
-    font-size:90%;
   }
 
   h1 {
