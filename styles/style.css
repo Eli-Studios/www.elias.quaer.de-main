@@ -73,7 +73,6 @@
 
 .contact {
   margin-top: 4.375rem;
-  margin-left: 4%;
   transition: 0.5s ease-in-out;
   will-change: transform;
 }
@@ -127,6 +126,11 @@
 
 .hamburger.active .hamburger-line:nth-child(3) {
   transform: translateY(-6px) rotate(-45deg);
+}
+
+h2 {
+  display: flex;
+  justify-content: center;
 }
 
 @media (max-width: 600px) {
@@ -246,7 +250,7 @@
   }
 
   .contact {
-    right: 0%;
+    right: 10%;
     left: 12.5%;
     width: 100%;
     padding: 0 1rem;
@@ -293,12 +297,6 @@
 .field {
   transition: 0.25s ease-in-out;
   will-change: transform;
-}
-
-.field:hover {
-  margin-top: 2.5%;
-  margin-bottom: 2.5%;
-  transform: translate(10%) scaleX(100%) scaleY(120%);
 }
 
 figcaption {
@@ -437,7 +435,7 @@ audio {
 }
 
 .audio:hover {
-  transform: scale(100%); 
+  transform: scale(150%); 
 }
 
 .nav {
@@ -473,6 +471,10 @@ body {
 @media (min-width: 1025px) {
   body {
     font-size: 200%;
+  }
+
+  .contact {
+    margin-left: 34.5%;
   }
 
   .hamburger {
@@ -531,11 +533,23 @@ body {
     animation-timeline: scroll(root);
     animation-range: 0px 200px;
   }
+
+  .field:hover {
+    margin-top: 2.5%;
+    margin-bottom: 2.5%;
+    transform: translate(5%) scaleX(110%) scaleY(120%);
+  }
 }
 
 @media (min-width: 1440px) {
   body {
     font-size: 250%;
+  }
+
+  .field:hover {
+    margin-top: 2.5%;
+    margin-bottom: 2.5%;
+    transform: translate(5%) scaleX(110%) scaleY(120%);
   }
 }
 
@@ -590,7 +604,8 @@ padding: 0% 0%;
   bottom: 0.9375rem;
   right: 0.625rem;
   z-index: 1000;
-  background-color: rgba(255, 255, 255, 0.9);
+  background-color: black;
+  color: white;
   padding: 0.5rem 1rem;
   border-radius: 5px;
   text-decoration: none;
@@ -604,20 +619,8 @@ padding: 0% 0%;
   to { opacity: 1; }
 }
 
-.totop:hover {
-  background-color: rgba(220, 220, 220, 0.95);
-}
-
-h2 {
-  text-align: center;
-}
-
 .music {
   color: black;
-  text-align: center;
-}
-
-.header {
   text-align: center;
 }
 
