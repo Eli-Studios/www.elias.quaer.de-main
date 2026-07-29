@@ -63,7 +63,7 @@
   position: relative;
   margin-left: 3.4375rem;
   margin-right: 1.5625rem;
-  margin-top: 7.8125rem;
+  margin-top: 120%;
   margin-bottom: 5.3125rem;
 }
 
@@ -146,10 +146,16 @@ h2 {
     background-color: white;
   }
 
+  .navigationSticky.hidden-mobile {
+    font-size: 94%;
+  }
+
   .nav {
     background-color: black; 
     color: white; 
   }
+  
+  /*hallo*/
 
   .lang, .youtube-logo {
     position: absolute;
@@ -178,9 +184,8 @@ h2 {
     padding: 1rem;
     box-sizing: border-box;
     transform: translateX(-100%);
-    transition: transform 0.3s ease;
-    font-size: 90%;
-    z-index: 1;
+    transition: transform 0s ease;
+    font-size: 150%;
   }
 
   .navigationSticky.nav-open {
@@ -230,6 +235,32 @@ h2 {
   .studio {
     margin-left: 1rem;
     margin-right: 1rem;
+  }
+
+  .sticky-header.scrolled-down .hamburger,
+  .sticky-header.scrolled-down .youtube-logo,
+  .sticky-header.scrolled-down .lang {
+    display: none;
+  }
+
+  .sticky-header.scrolled-down .navigationSticky {
+    transform: translateX(0);
+    transition: none;
+    position: relative;
+    top: 0;
+    flex-direction: row;
+    justify-content: center;
+    gap: 0;
+    background-color: transparent;
+    padding: 0;
+    width: auto;
+    border: none;
+  }
+
+  .sticky-header.scrolled-down .nav {
+    background-color: transparent;
+    color: white;
+    padding: 0.25rem 0.75rem;
   }
 }
 
