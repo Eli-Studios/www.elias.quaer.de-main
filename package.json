@@ -16,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/Eli-Studios/www.elias.quaer.de/issues"
   },
-  "homepage": "https://github.com/Eli-Studios/www.elias.quaer.de#readme"
+  "homepage": "https://github.com/Eli-Studios/www.elias.quaer.de#readme",
+  "devDependencies": {
+    "playwright": "^1.62.0"
+  }
 }

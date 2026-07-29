@@ -185,9 +185,11 @@ h2 {
   }
 
   .lang {
+    display: absolute;
     padding-top: 0.1rem;
     padding-bottom: 3rem;
     right: 1rem;
+    bottom: 0.25rem;
     font-size: 150%;
   }
 
@@ -229,11 +231,6 @@ h2 {
   .studio {
     margin-left: 1rem;
     margin-right: 1rem;
-  }
-
-  .lang {
-    display: absolute;
-    bottom: 0.25rem;
   }
 }
 
@@ -357,12 +354,15 @@ h1 {
 }
 
 .lang {
+  display: flex;
   width: 2.25rem;
   height: 2.25rem;
   position: absolute;
   right: 5.625rem;
-  padding-top: 0.45rem;
-  padding-bottom: 0.9rem;
+  justify-content: center;
+  align-items: center;
+  padding-top: 0.6rem;
+  padding-bottom: 0.65rem;
   padding-right: 1.25rem;
   padding-left: 1.25rem;
   border-radius: 10%;
@@ -372,6 +372,11 @@ h1 {
   font-style: normal;
   text-decoration: none;
   transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
+}
+
+#en {
+  padding-top: 0.4rem;
+  padding-bottom: 0.85rem;
 }
 
 .lang:hover {
