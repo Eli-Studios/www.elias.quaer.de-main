@@ -145,7 +145,11 @@ h2 {
 }
 
 @media (max-width: 353px) {
-  .lang,
+  .lang {
+    padding: 0.25rem;
+    right: 0rem;
+  }
+
   .youtube-logo {
     display: none !important;
   }
@@ -169,8 +173,8 @@ h2 {
     visibility: hidden;
   }
 
-  h1 {
-    width: 80%;
+  .nav {
+    padding: 0.25rem;
   }
 }
 
