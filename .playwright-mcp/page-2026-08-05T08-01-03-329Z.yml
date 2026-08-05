@@ -1,0 +1,55 @@
+- generic [active] [ref=e1]:
+  - 'heading "My Passion: Music" [level=1] [ref=e2]'
+  - generic [ref=e3]:
+    - link [ref=e4] [cursor=pointer]:
+      - /url: https://www.youtube.com/@Mukkimusic-v7s
+    - link "de" [ref=e7] [cursor=pointer]:
+      - /url: index_de.html
+    - navigation [ref=e8]:
+      - link "About" [ref=e9] [cursor=pointer]:
+        - /url: "#about"
+      - text: "|"
+      - link "Music" [ref=e10] [cursor=pointer]:
+        - /url: "#music"
+      - text: "|"
+      - link "Contact" [ref=e11] [cursor=pointer]:
+        - /url: "#contact"
+  - figure [ref=e12]:
+    - img "An uncolored profile image with a boy wearing a hoddy and headphones around his neck" [ref=e13]
+  - generic [ref=e14]:
+    - heading "About me" [level=2] [ref=e15]
+    - generic [ref=e16]:
+      - paragraph [ref=e17]: Hi, I'm Elias.
+      - paragraph [ref=e18]: As you might notice when reading the title of this site, I am very interested in music ;). I play the piano and cello and I often let my creativity flow into my own music-tracks.
+      - paragraph [ref=e19]: One of my favorit styles in music is filmmusic. I just love the soaring sound of a big orchestra in conjunction with other sometimes very experimental instruments and sounds.
+      - paragraph [ref=e20]: If you are curios in what I produced so far, checkout the tracks below.
+      - paragraph [ref=e21]: Yours,
+      - generic [ref=e22]: Elias
+  - generic [ref=e23]:
+    - heading "Music" [level=2] [ref=e24]
+    - figure "Dreams" [ref=e25]
+    - figure "The future begins Now" [ref=e28]
+    - figure "Memories" [ref=e31]
+    - figure "Nature" [ref=e34]
+    - figure "Avatar 2 Trailer-Soundtrack" [ref=e37]
+  - figure [ref=e40]:
+    - img "A homestudio monitor with a music production program open and hands playing a keyboard infront of it." [ref=e41]
+  - generic [ref=e42]:
+    - heading "Contact" [level=2] [ref=e43]
+    - generic [ref=e44]:
+      - generic [ref=e45]:
+        - text: "Name:"
+        - textbox "Name:" [ref=e46]
+      - generic [ref=e47]:
+        - text: "Email:"
+        - textbox "Email:" [ref=e48]
+      - generic [ref=e49]:
+        - text: "Message:"
+        - textbox "Message:" [ref=e50]
+      - button "Send Message" [ref=e51] [cursor=pointer]
+  - contentinfo [ref=e52]:
+    - paragraph [ref=e53]: © 2026 Elias Quär. All rights reserved.
+  - generic:
+    - paragraph:
+      - link "⮙" [ref=e54] [cursor=pointer]:
+        - /url: "#page-top"

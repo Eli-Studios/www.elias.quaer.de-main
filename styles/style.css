@@ -90,7 +90,7 @@
 
 .contact input[type="text"], .contact input[type="email"], .contact textarea {
   width: 100%;
-  padding: 15px;
+  padding: 14px;
   margin-bottom: 25px;
   border: 1px solid #ccc;
   border-radius: 4px;
@@ -310,9 +310,9 @@ h2 {
 .contact button {
   display: flex;
   position: relative;
-  margin-top: 35px;
-  margin-bottom: 50px;
-  font-size: 50%;
+  margin-top: 10px;
+  margin-bottom: 25px;
+  font-size: 45%;
   padding: 10px 15px;
   background-color: black;
   color: white;
@@ -629,10 +629,8 @@ figure:has(> .studio) {
 }
 
 .studio {
-  margin-top: 1.5625rem;
-  margin-bottom: 5.3125rem;
-  margin-left: 5.3125rem;
-  margin-right: 3.4375rem;
+  display: block;
+  margin: 1.5625rem auto 5.3125rem;
   border-radius: 50px;
   max-width: 100%;
   height: auto;
