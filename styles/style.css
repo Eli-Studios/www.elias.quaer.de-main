@@ -94,6 +94,14 @@
   box-sizing: border-box;
 }
 
+footer {
+  text-align: center;
+  font-size: 35%;
+  padding: 20px;
+  background-color: black;
+  color: white;
+}
+
 /* Hamburger button - hidden by default on desktop */
 .hamburger {
   display: none;
@@ -453,18 +461,14 @@ h1 {
 
 .audio {
   padding: 30px 0%;
+  margin-left: 10%;
   transition: 0.5s ease-in-out;
   border-width: 100%;
   width: min(80%);
 }
 
 audio {
-  width: min(25%);
   background-color: rgba(0, 0, 0, 0);
-}
-
-.audio:hover {
-  transform: scale(150%); 
 }
 
 .nav {
@@ -498,6 +502,19 @@ body {
 }
 
 @media (min-width: 1025px) {
+  .audio {
+    padding: 3% 0%;
+  }
+
+  .audio:hover {
+    transform: scale(150%); 
+  }
+
+
+  audio {
+    width: 30%;
+  }
+
   body {
     font-size: 200%;
   }
@@ -612,6 +629,7 @@ html {
 figure:has(> .studio) {
   display: flex;
   justify-content: center;
+  align-items: center;
 }
 
 .studio {
