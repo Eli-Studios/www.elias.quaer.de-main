@@ -214,8 +214,8 @@ h2 {
   h1 {
     font-size: 200%;
   }
+
   .contact {
-    right: 0;
     width: 100%;
     padding: 0 1rem;
     box-sizing: border-box;
@@ -517,10 +517,6 @@ body {
 
   body {
     font-size: 200%;
-  }
-
-  .contact {
-    margin-left: 34.5%;
   }
 
   .hamburger {
