@@ -72,25 +72,28 @@
 }
 
 .contact {
-  margin-top: 4.375rem;
+  width: 100%;
+  max-width: 560px;
+  margin: 4.375rem auto;
+  padding: 0 1rem;
+  box-sizing: border-box;
   transition: 0.5s ease-in-out;
   will-change: transform;
 }
 
-.contact label {  
-  margin-bottom: 5px; 
+.contact label {
+  margin-bottom: 5px;
   font-weight: normal;
-  color: burlywood; 
+  color: burlywood;
+  width: 100%;
 }
 
 .contact input[type="text"], .contact input[type="email"], .contact textarea {
-  display: flex;
-  width: 90%; 
-  max-width: 400px; 
-  padding: 10px; 
-  margin-bottom: 25px; 
-  border: 1px solid #ccc; 
-  border-radius: 4px; 
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 25px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
   box-sizing: border-box;
 }
 
@@ -278,14 +281,15 @@ h2 {
   }
 
   .contact {
-    right: 10%;
-    left: 12.5%;
     width: 100%;
+    max-width: 560px;
+    margin: 4.375rem auto;
     padding: 0 1rem;
     box-sizing: border-box;
   }
 
   .contact input[type="text"], .contact input[type="email"], .contact textarea {
+    width: 100%;
     max-width: 100%;
   }
 
@@ -519,6 +523,14 @@ body {
     font-size: 200%;
   }
 
+  .contact {
+    width: 100%;
+    max-width: 560px;
+    margin: 4.375rem auto;
+    padding: 0 1rem;
+    box-sizing: border-box;
+  }
+
   .hamburger {
     display: none;
   }
@@ -575,23 +587,11 @@ body {
     animation-timeline: scroll(root);
     animation-range: 0px 200px;
   }
-
-  .field:hover {
-    margin-top: 2.5%;
-    margin-bottom: 2.5%;
-    transform: translate(5%) scaleX(110%) scaleY(120%);
-  }
 }
 
 @media (min-width: 1440px) {
   body {
     font-size: 250%;
-  }
-
-  .field:hover {
-    margin-top: 2.5%;
-    margin-bottom: 2.5%;
-    transform: translate(5%) scaleX(110%) scaleY(120%);
   }
 }
 
