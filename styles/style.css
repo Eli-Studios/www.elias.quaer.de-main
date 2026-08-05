@@ -63,7 +63,7 @@
   position: relative;
   margin-left: 3.4375rem;
   margin-right: 1.5625rem;
-  margin-top: 120%;
+  margin-top: 7rem;
   margin-bottom: 5.3125rem;
 }
 
@@ -74,7 +74,7 @@
 .contact {
   width: 100%;
   max-width: 560px;
-  margin: 4.375rem auto;
+  margin: 4rem auto;
   padding: 0 1rem;
   box-sizing: border-box;
   transition: 0.5s ease-in-out;
@@ -144,6 +144,10 @@ h2 {
   justify-content: center;
 }
 
+@media (max-width: 330px) {
+
+}
+
 @media (max-width: 600px) {
   .sticky-header {
     justify-content: flex-end;
@@ -151,6 +155,7 @@ h2 {
 
   .hamburger {
     display: flex;
+    margin-right: 3rem;
   }
 
   .hamburger-line {
@@ -161,15 +166,9 @@ h2 {
     font-size: 94%;
   }
 
-  .nav {
-    font-size: 90%;
-    background-color: black; 
-    color: white; 
-  }
-
-  .lang, .youtube-logo {
-    position: absolute;
-    transition: transform 0.3s ease, opacity 0.3s ease;
+  .lang {
+    position: relative;
+    bottom: 0.4rem;
   }
 
   .lang.hidden-mobile {
@@ -205,13 +204,12 @@ h2 {
     display: absolute;
     padding-top: 0.1rem;
     padding-bottom: 3rem;
-    right: 1rem;
-    bottom: 0.25rem;
+    bottom: 0.15rem;
     font-size: 150%;
   }
 
   .youtube-logo {
-    right: 0.5rem;
+    right: 5rem;
   }
 
   h1 {
@@ -237,8 +235,8 @@ h2 {
   }
 
   .studio {
-    margin-left: 1rem;
-    margin-right: 1rem;
+    margin-left: 0.1rem;
+    margin-right: 0.1rem;
   }
 
   .sticky-header.scrolled-down .hamburger,
@@ -283,7 +281,7 @@ h2 {
   .contact {
     width: 100%;
     max-width: 560px;
-    margin: 4.375rem auto;
+    margin: 4rem auto;
     padding: 0 1rem;
     box-sizing: border-box;
   }
@@ -294,7 +292,19 @@ h2 {
   }
 
   .lang {
-    bottom: 0.4rem;
+    display: flex;
+    position: absolute;
+    top: 0.75rem;
+    right: 4.25rem !important;
+    padding: 0.25rem 0.5rem;
+    font-size: 120%;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0);
+    color: darkgreen;
+    border-color: darkgreen;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    z-index: 150;
   }
 
   .nav {
@@ -444,6 +454,7 @@ h1 {
   background-color: transparent;
   border-radius: 7px;
   transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
+  z-index: 151;
 }
 
 .youtube-logo:hover {
@@ -526,7 +537,7 @@ body {
   .contact {
     width: 100%;
     max-width: 560px;
-    margin: 4.375rem auto;
+    margin: 4rem auto;
     padding: 0 1rem;
     box-sizing: border-box;
   }
