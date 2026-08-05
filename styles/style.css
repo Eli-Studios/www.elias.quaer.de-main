@@ -145,6 +145,17 @@ h2 {
 }
 
 @media (max-width: 353px) {
+  .sticky-header .lang {
+    position: relative;
+    right: auto;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .sticky-header .hamburger {
+    display: none;
+  }
+
   .lang {
     padding: 0.25rem;
     right: 0rem;
