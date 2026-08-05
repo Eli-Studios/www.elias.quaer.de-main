@@ -144,8 +144,21 @@ h2 {
   justify-content: center;
 }
 
-@media (max-width: 330px) {
+@media (max-width: 353px) {
+  .lang,
+  .youtube-logo {
+    display: none !important;
+  }
 
+  .hamburger {
+    margin-right: 0;
+  }
+
+  .sticky-header {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
 }
 
 @media (max-width: 600px) {
@@ -201,7 +214,7 @@ h2 {
   }
 
   .lang {
-    display: absolute;
+    display: flex; /* not display: absolute; */
     padding-top: 0.1rem;
     padding-bottom: 3rem;
     bottom: 0.15rem;
