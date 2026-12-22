@@ -77,20 +77,20 @@
   will-change: transform;
 }
 
-.contact label {  
-  margin-bottom: 5px; 
+.contact label {
+  margin-bottom: 5px;
   font-weight: normal;
-  color: burlywood; 
+  color: burlywood;
 }
 
 .contact input[type="text"], .contact input[type="email"], .contact textarea {
   display: flex;
-  width: 90%; 
-  max-width: 400px; 
-  padding: 10px; 
-  margin-bottom: 25px; 
-  border: 1px solid #ccc; 
-  border-radius: 4px; 
+  width: 90%;
+  max-width: 400px;
+  padding: 10px;
+  margin-bottom: 25px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
   box-sizing: border-box;
 }
 
@@ -151,8 +151,8 @@ h2 {
   }
 
   .nav {
-    background-color: black; 
-    color: white; 
+    background-color: black;
+    color: white;
   }
 
   .lang, .youtube-logo {
@@ -211,10 +211,10 @@ h2 {
   }
 
   .contact {
-    right: 0;
-    width: 100%;
-    padding: 0 1rem;
-    box-sizing: border-box;
+    width: 450px;
+    margin: 0 auto;
+    transition: 0.5s ease-in-out;
+    will-change: transform;
   }
 
   .contact input[type="text"], .contact input[type="email"], .contact textarea {
@@ -274,15 +274,21 @@ h2 {
   }
 
   .contact {
-    right: 10%;
-    left: 12.5%;
-    width: 100%;
-    padding: 0 1rem;
-    box-sizing: border-box;
+    width: 450px;
+    margin: 0 auto;
+    transform: translateX(5%);
+    transition: 0.5s ease-in-out;
+    will-change: transform;
   }
 
   .contact input[type="text"], .contact input[type="email"], .contact textarea {
     max-width: 100%;
+  }
+
+  .field:hover {
+    margin-top: 2.5%;
+    margin-bottom: 2.5%;
+    transform: translate(0%) scaleX(108%) scaleY(108%);
   }
 
   .lang {
@@ -290,9 +296,9 @@ h2 {
   }
 
   .nav {
-    background-color: transparent; 
-    color: white; 
-  } 
+    background-color: transparent;
+    color: white;
+  }
 
   .navigationSticky {
     position: sticky;
@@ -303,13 +309,13 @@ h2 {
   display: flex;
   position: relative;
   margin-top: 35px;
-  margin-bottom: 50px;
+  margin-bottom: 25%;
   font-size: 50%;
   padding: 10px 15px;
   background-color: black;
   color: white;
-  cursor: pointer; 
-  border: 5px solid black; 
+  cursor: pointer;
+  border: 5px solid black;
   border-radius: 7px;
   transition: 0.15s ease-in-out;
 }
@@ -467,7 +473,7 @@ audio {
 }
 
 .audio:hover {
-  transform: scale(150%); 
+  transform: scale(150%);
 }
 
 .nav {
@@ -478,10 +484,10 @@ audio {
   font-weight: 400;
   font-style: normal;
   padding: 10px 20px;
-  background-color: whitesmoke; 
-  color: darkgreen; 
+  background-color: whitesmoke;
+  color: darkgreen;
   border-radius: 7px;
-  border-color: black; 
+  border-color: black;
   cursor: pointer;
   transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
 }
@@ -506,7 +512,11 @@ body {
   }
 
   .contact {
-    margin-left: 34.5%;
+    width: 450px;
+    margin: 0 auto;
+    transform: translateX(4.5%);
+    transition: 0.5s ease-in-out;
+    will-change: transform;
   }
 
   .hamburger {
@@ -569,13 +579,21 @@ body {
   .field:hover {
     margin-top: 2.5%;
     margin-bottom: 2.5%;
-    transform: translate(5%) scaleX(110%) scaleY(120%);
+    transform: translate(0%) scaleX(120%) scaleY(120%);
   }
 }
 
 @media (min-width: 1440px) {
   body {
     font-size: 250%;
+  }
+
+  .contact {
+    width: 450px;
+    margin: 0 auto;
+    transform: translateX(3.5%);
+    transition: 0.5s ease-in-out;
+    will-change: transform;
   }
 
   .field:hover {
@@ -655,5 +673,3 @@ padding: 0% 0%;
   color: black;
   text-align: center;
 }
-
-
